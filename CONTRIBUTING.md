@@ -20,7 +20,12 @@ You need Node.js 22.12 or later in the 22 series, 24, or 26 and later.
    npm run dev
    ```
 
-3. Create a branch for your change.
+3. Create a branch for your change from `dev`:
+
+   ```bash
+   git switch dev
+   git switch -c describe-your-change
+   ```
 
 ## Rules that keep Popmesh what it is
 
@@ -46,6 +51,8 @@ Then try your change in a browser:
 - Changes to shapes, textures or export: open a downloaded GLB in Blender, a game engine or another viewer, and check every side.
 
 Add a test when you fix a bug or change code in `packages/popmesh/src`, `src/lib` or `src/store.ts`.
+
+Open your pull request against `dev`, not `main`. Maintainers merge `dev` into `main` to release it.
 
 Keep each pull request to one change, and say what you tested and what you could not. By contributing, you agree that your work is released under the [MIT License](LICENSE).
 

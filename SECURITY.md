@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Fixes are made to the latest version on the default branch.
+Fixes are made to the latest version on the `main` branch.
 
 ## Reporting a problem
 
