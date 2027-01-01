@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true,
+    "types": ["vite/client", "unplugin-icons/types/react"],
+    "paths": { "@/*": ["./src/*"], "@core/*": ["./packages/popmesh/src/*"] }
+  },
+  "include": ["src", "packages/popmesh/src", "packages/popmesh/vite.config.ts", "vite.config.ts"]
+}

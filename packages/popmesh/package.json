@@ -1,0 +1,43 @@
+{
+  "name": "popmesh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn pictures into textured 3D cutouts and boxes, in the browser.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "keywords": [
+    "3d",
+    "three",
+    "react",
+    "cutout",
+    "box",
+    "texture"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/types/react.d.ts",
+      "default": "./dist/react.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "@types/three": "*",
+    "react": ">=18",
+    "three": ">=0.180.0"
+  },
+  "peerDependenciesMeta": {
+    "@types/three": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  }
+}

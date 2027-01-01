@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.*
+*.local
+.claude/settings.local.json
+*.tgz
+
+# Separate work with no licence of its own
+.claude/skills/human-craft/

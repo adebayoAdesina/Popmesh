@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: 'Geist Variable', sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-deep: var(--primary-deep);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-subtle: var(--destructive-subtle);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+}
+
+/* Generated from #0f766e with .claude/skills/human-craft/scripts/palette.py */
+:root {
+  --background: #fafafa;
+  --foreground: #1f2323;
+  --card: #ffffff;
+  --card-foreground: #1f2323;
+  --popover: #ffffff;
+  --popover-foreground: #1f2323;
+  --primary: #0f766e;
+  --primary-foreground: #ffffff;
+  --primary-hover: #0d645e;
+  --primary-deep: #103c39;
+  --secondary: #f3f4f4;
+  --secondary-foreground: #1f2323;
+  --muted: #f3f4f4;
+  --muted-foreground: #5f6d6c;
+  --accent: #f4fbfa;
+  --accent-foreground: #0f766e;
+  --destructive: #aa1821;
+  --destructive-subtle: #f9f0f1;
+  --border: #e6eae9;
+  --input: #7c8d8c;
+  --ring: #15a59a;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

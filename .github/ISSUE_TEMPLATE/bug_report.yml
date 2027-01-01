@@ -1,0 +1,39 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a JPG
+        2. Choose Box
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Firefox 140 on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: viewer
+    attributes:
+      label: Where did you open the GLB?
+      description: Only if the problem is with a downloaded model. Include the version.
+      placeholder: Blender 5.0
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots or files
+      description: Everything here is public. Only share pictures you are happy for anyone to see.
