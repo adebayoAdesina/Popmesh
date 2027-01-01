@@ -9,8 +9,7 @@ as a textured GLB for games. No AI models, backend or paid services.
 ## Status
 
 Built: cutouts, six-sided boxes, a choice of picture or colour for each side, sizes, several objects, ZIP download, picture links and "Get code".
-The `popmesh` package in `packages/popmesh` holds the 3D code, shared with the editor. It is not on npm; when it is,
-turn on `IS_PACKAGE_PUBLISHED` in `src/lib/site.ts`.
+The `popmesh` package in `packages/popmesh` holds the 3D code, shared with the editor. It is published on npm.
 Not tried yet: real photos by the user, Blender, game engines. Wait for the user's review before adding more.
 
 ## Stack

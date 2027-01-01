@@ -67,17 +67,10 @@ Import the repository in Netlify and deploy. `netlify.toml` already holds the bu
 Choose **Get code** to copy a component that shows the selected object. A picture from your computer must be added to your
 app's `public` folder, or replaced with a link in the same window.
 
-The code needs the `popmesh` package, which is **not on npm yet**. Until it is, build it here:
+The code needs the [`popmesh`](https://www.npmjs.com/package/popmesh) package:
 
 ```bash
-npm run build:package
-npm pack ./packages/popmesh
-```
-
-Then install the file that makes in your app, using its full path:
-
-```bash
-npm install /path/to/popmesh-0.1.0.tgz three
+npm install popmesh three
 ```
 
 [The package's README](packages/popmesh/README.md) lists every option.

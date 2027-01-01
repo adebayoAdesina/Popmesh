@@ -11,7 +11,7 @@ Notable changes to Popmesh. Versions follow [Semantic Versioning](https://semver
 - Width, height, depth and rounded edges
 - Several objects in one project, downloaded as GLB files or one ZIP
 - Pictures opened from links
-- "Get code", which gives a React component to copy, and the `popmesh` package it uses (not on npm yet)
+- "Get code", which gives a React component to copy, and the `popmesh` package it uses
 - "How it works" page
 - Logo
 - Docker image

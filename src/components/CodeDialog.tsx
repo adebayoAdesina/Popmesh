@@ -11,7 +11,6 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { loadLink, pictureLink, type Picture } from '@/lib/picture'
-import { IS_PACKAGE_PUBLISHED } from '@/lib/site'
 import { sourceOf, toSnippet } from '@/lib/snippet'
 import { editorActions, useAppDispatch, useEditor } from '@/store'
 
@@ -57,11 +56,6 @@ function CodeDetails({ object }: { object: SceneObject }) {
 
   return (
     <div className="grid min-w-0 gap-5 overflow-y-auto p-4">
-      {!IS_PACKAGE_PUBLISHED && (
-        <p className="rounded-md bg-muted p-3 text-sm">
-          The popmesh package is not on npm yet. Until it is, build it from this project; the README explains how.
-        </p>
-      )}
       {used.length > 0 && (
         <section aria-label="Pictures" className="grid gap-3">
           <div>
